@@ -1,6 +1,6 @@
 Welcome to the Alumni Management System wiki!
  
-> This is a Alumni Management System, where the college alumni can be managed or can also used used in other places too.
+> This is a Alumni Management System, where the college alumni can be managed or can also used in other places too.
 
 This project is created by using the **_create-react-app_**
 
